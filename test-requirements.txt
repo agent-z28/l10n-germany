@@ -1,1 +1,1 @@
-fints<5  # 5.x requires lxml>=6, which breaks the lxml version pinned by Odoo 18
+odoo-addon-account_statement_import_online_fints @ git+https://github.com/OCA/l10n-germany@refs/pull/269/head#subdirectory=account_statement_import_online_fints
